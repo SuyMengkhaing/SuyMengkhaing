@@ -19,5 +19,5 @@ C | VS Code | GitHub | Canva | AI Tools
 To build strong technical foundations, improve my problem-solving skills, explore new technologies, and grow into a skilled software engineer.
 
 > "Learning today, building tomorrow. 🚀"
-## Contact me : 
+## Contact me : [GITHUB PROFILES](https://github.com/SuyMengkhaing)
 **Thanks for visiting my repository!**
