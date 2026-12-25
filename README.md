@@ -1,5 +1,3 @@
-
-
 # Hello I'm Suy Mengkhaing, a first-year software engineering student at CADT.
 
 ## 📚 Subjects I'm Learning
