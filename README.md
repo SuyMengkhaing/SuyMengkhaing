@@ -1,16 +1,23 @@
-## Hey Youu 👋
+##**MY respositoty**
 
-<!--
-**SuyMengkhaing/SuyMengkhaing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hello I'm Suy Mengkhaing, a first-year software engineering student at CADT.
 
-Here are some ideas to get you started:
+## 📚 Subjects I'm Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 **Algorithm & Computational Thinking:** Pseudocode, algorithms, and C programming.
+- 📐 **Linear Algebra:** Vectors, matrices, eigenvalues, and eigenvectors.
+- 🤖 **Digital Literacy & AI:** Digital skills, AI fundamentals, and responsible AI.
+- 🎨 **Visual Art:** Graphic design, creativity, and poster making.
+- 🌱 **Personal Development & Critical Thinking:** Communication, problem-solving, and self-improvement.
+
+## 🛠️ Tools I used 
+
+C | VS Code | GitHub | Canva | AI Tools 
+
+## 🎯 My Goal
+
+To build strong technical foundations, improve my problem-solving skills, explore new technologies, and grow into a skilled software engineer.
+
+> "Learning today, building tomorrow. 🚀"
+
+**Thanks for visiting my repository!**
